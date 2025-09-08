@@ -3,7 +3,12 @@ import Navbar from './Ui/Navbar'
 import MobileMenu from './Ui/MobileMenu';
 import LoadingScreenAnimation from './Ui/LoadingScreenAnimation';
 import Home from './sections/Home';
-import contact from './sections/Contact';
+import AnimationWaves from './Ui/AnimationWaves';
+import About from './sections/About';
+import Projects from './sections/Projects';
+import { Contact } from './sections/Contact';
+import RevealOnscroll from './Ui/RevealOnscroll';
+import Footer from './sections/Footer';
 function App() {
 
   const [isLoading, setIsLoading] = React.useState(false);
@@ -15,7 +20,15 @@ function App() {
       <Navbar isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen}/>
 
       <MobileMenu isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen}/>
-      <Home />
+      <RevealOnscroll>
+        <Home />
+        <AnimationWaves />
+        </RevealOnscroll>
+        <About />
+        <Projects />
+        <Contact />
+        <Footer />
+
     </>
   )
 }

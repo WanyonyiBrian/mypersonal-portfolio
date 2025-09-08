@@ -9,7 +9,7 @@ export default function LoadingScreenAnimation({ onComplete }) {
         let index = 0;
         const interval = setInterval(() =>{
             setText(fullText.substring(0, index))
-            index++;
+            index = index + 1;
 
             if (index > fullText.length) {
                 clearInterval(interval);
